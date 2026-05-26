@@ -182,7 +182,7 @@ let aluno = Aluno(
 
 print(aluno.getDescricao())
 
-print("\n⚡ Evoluindo treinador...\n")
+print("\n Evoluindo treinador...\n")
 sleep(2)
 
 aluno.atualizarPlano(novoPlano: CatalogoPlanos.golem)
