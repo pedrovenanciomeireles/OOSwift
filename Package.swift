@@ -15,6 +15,12 @@ let package = Package(
         .executableTarget(
             name: "Entrega_2"
         ),
+        .executableTarget(
+            name: "Entrega_3"
+        ),
+        .executableTarget(
+            name: "Entrega_4"
+        ),
     ]
 )
 
